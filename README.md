@@ -118,6 +118,8 @@ What the apps do, across every device:
 
 **[Ecamm Live](https://www.ecamm.com/mac/ecammlive/):** Mac live production with guests, scenes and camera control. `Paid` · macOS
 
+**[CamSwitch](https://camswitch.app/):** switch between cameras and scenes during a stream and keep separate recordings for editing. `Paid` · macOS
+
 **[vMix](https://www.vmix.com):** professional grade switcher with replay and NDI. `Paid` · Windows
 
 **[StreamElements](https://streamelements.com):** overlays, alerts and a chat bot that runs in the cloud. `Free` · Web
