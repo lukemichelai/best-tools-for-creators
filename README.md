@@ -52,6 +52,8 @@ What the apps do, across every device:
 
 **[Speakflow](https://www.speakflow.com):** web prompter with voice following and shared team scripts. `Freemium` · Web
 
+**[YapCam](https://yapcam.cc):** an iPhone and iPad camera that shows the script under the lens and follows your voice in 33 languages, plus a free web teleprompter that records from your webcam. `Freemium` · iOS, iPadOS, Web
+
 **[CuePrompter](https://cueprompter.com):** no frills browser prompter, nothing to install. `Free` · Web
 
 **[Elgato Prompter](https://www.elgato.com/us/en/p/prompter):** small display that sits under the lens, driven by free Camera Hub software. `Paid hardware` · macOS, Windows
