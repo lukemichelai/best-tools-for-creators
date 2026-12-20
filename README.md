@@ -204,6 +204,8 @@ What the apps do, across every device:
 
 ## Music and sound effects
 
+**[Klakk](https://tryklakk.com/en/keyboard-sounds/):** plays keyboard sounds as you type, giving writers audible feedback while drafting scripts or newsletters. `Paid` · macOS, Windows
+
 **[Epidemic Sound](https://www.epidemicsound.com):** cleared music and effects with channel wide licensing. `Paid` · Web
 
 **[Artlist](https://artlist.io):** music, effects and footage under one licence. `Paid` · Web
