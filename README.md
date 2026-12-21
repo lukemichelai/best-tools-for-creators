@@ -192,6 +192,8 @@ What the apps do, across every device:
 
 **[Photopea](https://www.photopea.com):** a Photoshop like editor that runs in a browser tab and opens PSD files. `Free` · Web
 
+**[Nexior](https://studio.acedata.cloud/):** self-hostable image workspace for creators who want to turn a reference image into thumbnail or cover variants using a metered API. `Open source` · Web
+
 **[Affinity](https://affinity.serif.com):** photo, vector and layout apps with one payment instead of a subscription. `Paid` · macOS, Windows, iPadOS
 
 **[Adobe Photoshop](https://www.adobe.com/products/photoshop.html):** still the reference for compositing and retouching. `Paid` · macOS, Windows, iPadOS
