@@ -234,6 +234,8 @@ What the apps do, across every device:
 
 **[Buffer](https://buffer.com):** simple scheduling across the major platforms. `Freemium` · Web, iOS, Android
 
+**[Sofia](https://www.sofia-post.com/en):** turn a product photo into a social caption and schedule it from WhatsApp. `Freemium` · Web, WhatsApp
+
 **[Later](https://later.com):** visual planner with a focus on Instagram and TikTok. `Freemium` · Web, iOS, Android
 
 **[Metricool](https://metricool.com):** scheduling plus analytics and competitor tracking in one panel. `Freemium` · Web, iOS, Android
